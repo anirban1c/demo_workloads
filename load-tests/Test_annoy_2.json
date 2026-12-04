@@ -1,0 +1,630 @@
+{
+  "version": 2,
+  "id": "95ffa36c-4928-4bdd-b430-e0b726b70eb4",
+  "name": "Test_annoy_2",
+  "startUrl": "https://www.national-lottery.co.uk/",
+  "steps": [
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "button[data-testid=\"button-sign-in\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-sign-in' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[normalize-space()='Sign in']"
+        }
+      ],
+      "name": "Click \"Sign in\"",
+      "waitForNav": true
+    },
+    {
+      "type": "enter_value",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "identifier"
+        },
+        {
+          "type": "css",
+          "value": "input[data-testid=\"input-identifier\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='input-identifier' and @type='text']"
+        }
+      ],
+      "value": "ailsamcknight",
+      "name": "Enter \"Your email address\""
+    },
+    {
+      "type": "enter_value",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "password"
+        },
+        {
+          "type": "css",
+          "value": "input[data-testid=\"input-password-field-password\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='input-password-field-password' and @type='password']"
+        }
+      ],
+      "value": "{{password}}",
+      "name": "Enter \"Password\""
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "button[data-testid=\"button-sign-in\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-sign-in' and @type='submit']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[normalize-space()='Sign in']"
+        }
+      ],
+      "name": "Click \"Sign in\""
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "//a[normalize-space()='Play for £2.00, lotto']"
+        }
+      ],
+      "name": "Click \"Play for £2.00, lotto\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "choose-numbers-line-0"
+        },
+        {
+          "type": "css",
+          "value": "button[data-testid=\"button-choose-numbers-line-0\"]"
+        },
+        {
+          "type": "css",
+          "value": "button[aria-label=\"Choose numbers for line 1\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-choose-numbers-line-0' and @aria-label='Choose numbers for line 1']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-choose-numbers-line-0' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@aria-label='Choose numbers for line 1' and @type='button']"
+        }
+      ],
+      "name": "Click \"Choose numbers\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "selection-7"
+        },
+        {
+          "type": "css",
+          "value": "input[data-testid=\"checkbox-input-7\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[aria-label=\"Number 7\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[name=\"selection\"][value=\"7\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-7' and @aria-label='Number 7']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-7' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-7' and @role='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-7' and @type='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 7' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 7' and @role='checkbox']"
+        }
+      ],
+      "name": "Click \"7\""
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "selection-20"
+        },
+        {
+          "type": "css",
+          "value": "input[data-testid=\"checkbox-input-20\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[aria-label=\"Number 20\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[name=\"selection\"][value=\"20\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-20' and @aria-label='Number 20']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-20' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-20' and @role='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-20' and @type='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 20' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 20' and @role='checkbox']"
+        }
+      ],
+      "name": "Click \"20\""
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "selection-33"
+        },
+        {
+          "type": "css",
+          "value": "input[data-testid=\"checkbox-input-33\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[aria-label=\"Number 33\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[name=\"selection\"][value=\"33\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-33' and @aria-label='Number 33']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-33' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-33' and @role='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-33' and @type='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 33' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 33' and @role='checkbox']"
+        }
+      ],
+      "name": "Click \"33\""
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "selection-35"
+        },
+        {
+          "type": "css",
+          "value": "input[data-testid=\"checkbox-input-35\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[aria-label=\"Number 35\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[name=\"selection\"][value=\"35\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-35' and @aria-label='Number 35']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-35' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-35' and @role='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-35' and @type='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 35' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 35' and @role='checkbox']"
+        }
+      ],
+      "name": "Click \"35\""
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "selection-37"
+        },
+        {
+          "type": "css",
+          "value": "input[data-testid=\"checkbox-input-37\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[aria-label=\"Number 37\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[name=\"selection\"][value=\"37\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-37' and @aria-label='Number 37']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-37' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-37' and @role='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-37' and @type='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 37' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 37' and @role='checkbox']"
+        }
+      ],
+      "name": "Click \"37\""
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "selection-52"
+        },
+        {
+          "type": "css",
+          "value": "input[data-testid=\"checkbox-input-52\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[aria-label=\"Number 52\"]"
+        },
+        {
+          "type": "css",
+          "value": "input[name=\"selection\"][value=\"52\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-52' and @aria-label='Number 52']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-52' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-52' and @role='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@data-testid='checkbox-input-52' and @type='checkbox']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 52' and @name='selection']"
+        },
+        {
+          "type": "xpath",
+          "value": "//input[@aria-label='Number 52' and @role='checkbox']"
+        }
+      ],
+      "name": "Click \"52\""
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "button[data-testid=\"button-confirm-selection\"]"
+        },
+        {
+          "type": "css",
+          "value": "button[aria-label=\"Confirm selected numbers\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-confirm-selection' and @aria-label='Confirm selected numbers']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-confirm-selection' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@aria-label='Confirm selected numbers' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[normalize-space()='Confirm Selection']"
+        }
+      ],
+      "name": "Click \"Confirm Selection\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "button[data-testid=\"button-confirm-ticket\"]"
+        },
+        {
+          "type": "css",
+          "value": "button[aria-label=\"Continue. Ticket price is £4.00.\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-confirm-ticket' and @aria-label='Continue. Ticket price is £4.00.']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-confirm-ticket' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@aria-label='Continue. Ticket price is £4.00.' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[normalize-space()='Continue']"
+        }
+      ],
+      "name": "Click \"Continue\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "button[data-testid=\"button-confirm-modal-confirm\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-confirm-modal-confirm' and @type='submit']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[normalize-space()='Deposit funds to continue']"
+        }
+      ],
+      "name": "Click \"Deposit funds to continue\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "id",
+          "value": "button-close-modal"
+        },
+        {
+          "type": "css",
+          "value": "button[data-testid=\"modal-close-button\"]"
+        },
+        {
+          "type": "css",
+          "value": "button[aria-label=\"Close Modal\"]"
+        },
+        {
+          "type": "name",
+          "value": "Close Modal"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='modal-close-button' and @aria-label='Close Modal']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='modal-close-button' and @name='Close Modal']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='modal-close-button' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@aria-label='Close Modal' and @name='Close Modal']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@aria-label='Close Modal' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@name='Close Modal' and @type='button']"
+        }
+      ],
+      "name": "Click button-close-modal",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "a[data-testid=\"all-games-breadcrumb-link\"]"
+        },
+        {
+          "type": "link",
+          "value": "All games"
+        },
+        {
+          "type": "css",
+          "value": "a[href=\"/games\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//a[normalize-space()='All games']"
+        }
+      ],
+      "name": "Click \"All games\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > a",
+          "fragile": true
+        }
+      ],
+      "name": "Click \"View all games\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "a[href=\"/games/instant-win-games/monopoly-grid-locker\"]"
+        }
+      ],
+      "name": "Click \"NewMONOPOLY Grid Locker Up to £1 MILLION\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "button[data-testid=\"button-iwg-game-page-try\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-iwg-game-page-try' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[normalize-space()='Try']"
+        }
+      ],
+      "name": "Click \"Try\"",
+      "waitForNav": true
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "button[data-testid=\"my-account-button\"]"
+        },
+        {
+          "type": "css",
+          "value": "button[aria-label=\"My account\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='my-account-button' and @aria-label='My account']"
+        }
+      ],
+      "name": "Click button[data-testid=\"my-account-button\"]"
+    },
+    {
+      "type": "click_element",
+      "selectors": [
+        {
+          "type": "css",
+          "value": "button[data-testid=\"button-log-out\"]"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[@data-testid='button-log-out' and @type='button']"
+        },
+        {
+          "type": "xpath",
+          "value": "//button[normalize-space()='Sign out']"
+        }
+      ],
+      "name": "Click \"Sign out\""
+    }
+  ]
+}
